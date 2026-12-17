@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>নামজারি (মিউটেশন) আবেদন মেকার বাংলাদেশ | Mutation Application Maker — Easy CV BD</title>
+<meta name="description" content="জমির নামজারি (মিউটেশন) আবেদনপত্র সহজে তৈরি করুন — আবেদনকারী ও পূর্বের মালিকের পূর্ণ তথ্য, জমির তফসিল (মৌজা, খতিয়ান, দাগ), দলিলের বিবরণ, সংযুক্ত কাগজপত্র ও সাক্ষীর স্বাক্ষরের জায়গাসহ লাইভ প্রিভিউ, কপি ও A4 প্রিন্ট। Mutation application maker for Bangladesh land.">
+<link rel="canonical" href="https://easycvbd.github.io/mutation-application-maker-bangladesh/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="নামজারি (মিউটেশন) আবেদন মেকার বাংলাদেশ | Mutation Application Maker">
+<meta property="og:description" content="নামজারি আবেদনপত্রের খসড়া তৈরি করুন — আবেদনকারী, জমির তফসিল, দলিলের বিবরণ, সংযুক্তি ও সাক্ষীর স্বাক্ষরসহ লাইভ প্রিভিউ ও A4 প্রিন্ট।">
+<meta property="og:url" content="https://easycvbd.github.io/mutation-application-maker-bangladesh/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="নামজারি (মিউটেশন) আবেদন মেকার বাংলাদেশ | Mutation Application Maker">
+<meta name="twitter:description" content="নামজারি আবেদনপত্রের খসড়া তৈরি করুন — আবেদনকারী, জমির তফসিল, দলিলের বিবরণ, সংযুক্তি ও সাক্ষীর স্বাক্ষরসহ লাইভ প্রিভিউ ও A4 প্রিন্ট।">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans Bengali","Hind Siliguri",system-ui,sans-serif;background:#eef2f7;color:#1c2733;line-height:1.55}
+header{background:linear-gradient(135deg,#0b4f6c,#12805c);color:#fff;padding:28px 18px;text-align:center}
+header h1{margin:0 0 8px;font-size:clamp(22px,4vw,34px)}
+header p{margin:0 auto;max-width:820px;opacity:.95}
+.wrap{max-width:1280px;margin:0 auto;padding:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 10px rgba(16,42,67,.08);margin-bottom:18px}
+.card h2{margin:0 0 12px;font-size:19px;color:#0b4f6c;border-bottom:2px solid #e3edf5;padding-bottom:8px}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.f{grid-template-columns:1fr}}
+label{display:block;font-size:13.5px;font-weight:600;margin-bottom:8px}
+label span{display:block;margin-bottom:4px;color:#33475b}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid #c4d2df;border-radius:8px;font:inherit;font-size:14.5px;background:#fbfdff}
+textarea{min-height:64px;resize:vertical}
+.full{grid-column:1/-1}
+.checks label{font-weight:400;display:flex;gap:8px;align-items:flex-start}
+.checks input{width:auto;margin-top:4px}
+.btns{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}
+button{border:0;border-radius:9px;padding:11px 18px;font:inherit;font-weight:700;cursor:pointer;background:#12805c;color:#fff}
+button.alt{background:#0b4f6c}
+button:hover{opacity:.92}
+.preview-wrap{position:sticky;top:14px}
+@media(max-width:900px){.preview-wrap{position:static}}
+#preview{background:#fff;border:1px solid #d7e1ec;border-radius:6px;padding:34px 38px;font-family:"Noto Serif Bengali","Noto Sans Bengali",serif;font-size:15.5px;line-height:1.75;color:#111;box-shadow:0 2px 12px rgba(16,42,67,.10)}
+#preview h3{text-align:center;margin:0 0 4px;font-size:19px;text-decoration:underline}
+#preview .sub{text-align:center;margin:0 0 14px;font-size:14px}
+#preview p{margin:0 0 10px;text-align:justify}
+#preview table{width:100%;border-collapse:collapse;margin:8px 0 12px;font-size:14.5px}
+#preview th,#preview td{border:1px solid #555;padding:5px 8px;text-align:left;vertical-align:top}
+#preview th{background:#f2f5f8;width:38%}
+.sigrow{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:34px}
+.sig{font-size:14.5px}
+.sig .line{border-top:1px solid #111;margin-top:44px;padding-top:5px}
+.note{background:#fff8e6;border:1px solid #f0d48a;border-radius:10px;padding:12px 14px;font-size:14px}
+.faq h3{margin:16px 0 4px;font-size:16px;color:#0b4f6c}
+.faq p{margin:0}
+footer{text-align:center;padding:22px 14px 34px;color:#486175;font-size:14px}
+a{color:#0b6e8c}
+@media print{
+  body{background:#fff}
+  header,.formcol,.btns,.faqcard,footer,.note{display:none!important}
+  .wrap{padding:0;max-width:none}
+  .grid{display:block}
+  .preview-wrap{position:static}
+  #preview{border:0;box-shadow:none;border-radius:0;padding:0;font-size:11.5pt;line-height:1.6}
+  #preview table{font-size:10.5pt}
+  .sigrow,.keep{page-break-inside:avoid}
+  @page{size:A4;margin:15mm 16mm}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>নামজারি (মিউটেশন) আবেদন মেকার</h1>
+<p>Mutation Application Maker for Bangladesh — জমি কেনা, উত্তরাধিকার বা অন্য সূত্রে পাওয়া জমির নামজারির জন্য সহকারী কমিশনার (ভূমি) বরাবর আবেদনপত্রের খসড়া তৈরি করুন। তথ্য লিখলেই ডান পাশে লাইভ প্রিভিউ দেখা যাবে; শেষে কপি করুন অথবা A4 সাইজে প্রিন্ট / PDF করুন।</p>
+</header>
+<div class="wrap">
+<div class="grid">
+<div class="formcol">
+
+<section class="card">
+<h2>১. আবেদনের তথ্য</h2>
+<div class="f">
+<label><span>আবেদনের তারিখ</span><input id="appDate" type="date"></label>
+<label><span>আবেদনের স্থান</span><input id="appPlace" placeholder="যেমন: সাভার, ঢাকা"></label>
+<label><span>বরাবর — উপজেলা ভূমি অফিস (উপজেলা)</span><input id="officeUpazila" placeholder="যেমন: সাভার"></label>
+<label><span>জেলা</span><input id="officeDistrict" placeholder="যেমন: ঢাকা"></label>
+<label class="full"><span>নামজারির ধরন / সূত্র</span>
+<select id="mutType">
+<option>ক্রয়সূত্রে (দলিলমূলে)</option>
+<option>উত্তরাধিকারসূত্রে (ওয়ারিশমূলে)</option>
+<option>দানসূত্রে (দানপত্র দলিলমূলে)</option>
+<option>বণ্টনসূত্রে (বণ্টননামা দলিলমূলে)</option>
+<option>আদালতের ডিক্রি / রায়সূত্রে</option>
+<option>অন্যান্য</option>
+</select></label>
+<label class="full"><span>অন্যান্য হলে লিখুন (ঐচ্ছিক)</span><input id="mutTypeOther" placeholder="সূত্রের বিবরণ"></label>
+</div>
+</section>
+
+<section class="card">
+<h2>২. আবেদনকারীর তথ্য</h2>
+<div class="f">
+<label><span>পূর্ণ নাম *</span><input id="aName" placeholder="আবেদনকারীর নাম"></label>
+<label><span>পিতার নাম</span><input id="aFather"></label>
+<label><span>মাতার নাম</span><input id="aMother"></label>
+<label><span>স্বামী/স্ত্রীর নাম (প্রযোজ্য হলে)</span><input id="aSpouse"></label>
+<label><span>জাতীয় পরিচয়পত্র নম্বর (ঐচ্ছিক)</span><input id="aNid"></label>
+<label><span>মোবাইল নম্বর</span><input id="aMobile" placeholder="01XXXXXXXXX"></label>
+<label class="full"><span>বর্তমান ঠিকানা</span><textarea id="aPresent" placeholder="বাসা/হোল্ডিং, রোড, গ্রাম/এলাকা, ডাকঘর, উপজেলা, জেলা"></textarea></label>
+<label class="full"><span>স্থায়ী ঠিকানা</span><textarea id="aPermanent" placeholder="গ্রাম, ডাকঘর, উপজেলা, জেলা"></textarea></label>
+</div>
+</section>
+
+<section class="card">
+<h2>৩. পূর্বের মালিক / হস্তান্তরকারীর তথ্য</h2>
+<div class="f">
+<label><span>পূর্ণ নাম</span><input id="pName" placeholder="যাঁর নামে খতিয়ান আছে / বিক্রেতা / মৃত ব্যক্তি"></label>
+<label><span>পিতার নাম</span><input id="pFather"></label>
+<label><span>মাতার নাম</span><input id="pMother"></label>
+<label><span>আবেদনকারীর সঙ্গে সম্পর্ক</span><input id="pRelation" placeholder="যেমন: বিক্রেতা / পিতা / দাতা"></label>
+<label><span>জাতীয় পরিচয়পত্র নম্বর (ঐচ্ছিক)</span><input id="pNid"></label>
+<label><span>মোবাইল নম্বর (থাকলে)</span><input id="pMobile"></label>
+<label class="full"><span>ঠিকানা</span><textarea id="pAddress" placeholder="গ্রাম/এলাকা, ডাকঘর, উপজেলা, জেলা"></textarea></label>
+</div>
+</section>
+
+<section class="card">
+<h2>৪. জমির তফসিল</h2>
+<div class="f">
+<label><span>জেলা</span><input id="lDistrict"></label>
+<label><span>উপজেলা / থানা</span><input id="lUpazila"></label>
+<label><span>মৌজা</span><input id="lMouza"></label>
+<label><span>জে.এল. নম্বর</span><input id="lJl"></label>
+<label><span>খতিয়ান নম্বর (সি.এস./এস.এ./আর.এস./বি.এস.)</span><input id="lKhatian" placeholder="যেমন: আর.এস. ১২৩৪"></label>
+<label><span>দাগ নম্বর</span><input id="lDag" placeholder="যেমন: ৫৬৭, ৫৬৮"></label>
+<label><span>জমির পরিমাণ (শতাংশ)</span><input id="lAmount" type="number" min="0" step="any" placeholder="যেমন: ১০.৫ লিখুন 10.5"></label>
+<label><span>পরিমাণ কথায় (স্বয়ংক্রিয়, বদলানো যাবে)</span><input id="lAmountWords"></label>
+<label><span>জমির শ্রেণি / প্রকৃতি</span><input id="lClass" placeholder="যেমন: নাল / বাড়ি / ভিটি"></label>
+<label><span>খতিয়ানে লিপিবদ্ধ মালিকের নাম</span><input id="lRecordedOwner"></label>
+<label class="full"><span>চৌহদ্দি (ঐচ্ছিক)</span><textarea id="lBoundary" placeholder="উত্তরে: ..., দক্ষিণে: ..., পূর্বে: ..., পশ্চিমে: ..."></textarea></label>
+</div>
+</section>
+
+<section class="card">
+<h2>৫. মালিকানা অর্জনের বিবরণ</h2>
+<div class="f">
+<label><span>দলিলের ধরন</span><input id="dType" placeholder="যেমন: সাফ-কবলা / দানপত্র / বণ্টননামা"></label>
+<label><span>দলিল নম্বর</span><input id="dNo"></label>
+<label><span>দলিলের তারিখ</span><input id="dDate" type="date"></label>
+<label><span>সাব-রেজিস্ট্রি অফিস</span><input id="dOffice" placeholder="যেমন: সাভার সাব-রেজিস্ট্রি অফিস"></label>
+<label><span>দলিলের মূল্য (টাকা, ঐচ্ছিক)</span><input id="dValue" type="number" min="0" step="any"></label>
+<label><span>মূল্য কথায় (স্বয়ংক্রিয়, বদলানো যাবে)</span><input id="dValueWords"></label>
+<label class="full"><span>মালিকানার ধারাবাহিকতা / পটভূমি</span><textarea id="dBackground" placeholder="যেমন: পূর্বের মালিকের কাছ থেকে ক্রয় করে দখলে আছি; অথবা পিতার মৃত্যুর পর ওয়ারিশসূত্রে পেয়েছি — নিজের ভাষায় লিখুন"></textarea></label>
+<label class="full"><span>বর্তমান দখল ও ভোগদখলের বিবরণ</span><textarea id="dPossession" placeholder="যেমন: জমিটি আমার দখলে আছে এবং আমি চাষাবাদ/বসবাস করে আসছি"></textarea></label>
+<label class="full"><span>বিশেষ কোনো তথ্য (ঐচ্ছিক)</span><textarea id="dExtra" placeholder="অন্য ওয়ারিশ, আপত্তি, মামলা বা অন্য প্রাসঙ্গিক তথ্য থাকলে লিখুন"></textarea></label>
+</div>
+</section>
+
+<section class="card">
+<h2>৬. সংযুক্ত কাগজপত্র ও অনুলিপি</h2>
+<p style="font-size:13.5px;color:#486175;margin-top:0">আপনার ক্ষেত্রে যেসব কাগজ সংযুক্ত করছেন সেগুলোতে টিক দিন। অফিস ও ক্ষেত্র অনুযায়ী প্রয়োজনীয় কাগজ ভিন্ন হতে পারে — জমা দেওয়ার আগে সংশ্লিষ্ট ভূমি অফিস থেকে জেনে নিন।</p>
+<div class="checks f">
+<label><input type="checkbox" class="enc" value="মূল দলিলের সত্যায়িত অনুলিপি"> মূল দলিলের সত্যায়িত অনুলিপি</label>
+<label><input type="checkbox" class="enc" value="খতিয়ানের অনুলিপি (সি.এস./এস.এ./আর.এস./বি.এস.)"> খতিয়ানের অনুলিপি</label>
+<label><input type="checkbox" class="enc" value="নামজারি খতিয়ানের অনুলিপি (পূর্বের মালিকের)"> পূর্বের নামজারি খতিয়ান</label>
+<label><input type="checkbox" class="enc" value="ডি.সি.আর. (DCR) এর অনুলিপি"> ডি.সি.আর. (DCR)</label>
+<label><input type="checkbox" class="enc" value="হাল সনের খাজনা পরিশোধের রশিদ"> খাজনার রশিদ</label>
+<label><input type="checkbox" class="enc" value="জাতীয় পরিচয়পত্রের অনুলিপি"> জাতীয় পরিচয়পত্রের অনুলিপি</label>
+<label><input type="checkbox" class="enc" value="আবেদনকারীর ছবি"> আবেদনকারীর ছবি</label>
+<label><input type="checkbox" class="enc" value="ওয়ারিশ সনদপত্র"> ওয়ারিশ সনদপত্র</label>
+<label><input type="checkbox" class="enc" value="মৃত্যু সনদপত্র"> মৃত্যু সনদপত্র</label>
+<label><input type="checkbox" class="enc" value="বায়া দলিলের অনুলিপি"> বায়া দলিলের অনুলিপি</label>
+<label><input type="checkbox" class="enc" value="ভূমি উন্নয়ন কর পরিশোধের প্রমাণ"> ভূমি উন্নয়ন করের প্রমাণ</label>
+<label><input type="checkbox" class="enc" value="আদালতের রায়/ডিক্রির অনুলিপি"> আদালতের রায়/ডিক্রি</label>
+</div>
+<div class="f" style="margin-top:10px">
+<label class="full"><span>অন্যান্য সংযুক্তি (ঐচ্ছিক)</span><input id="encOther" placeholder="কমা দিয়ে আলাদা করে লিখুন"></label>
+<label class="full"><span>অনুলিপি যাঁদের দেওয়া হবে (ঐচ্ছিক)</span><input id="copyTo" placeholder="যেমন: ইউনিয়ন ভূমি অফিস"></label>
+</div>
+</section>
+
+<section class="card">
+<h2>৭. সাক্ষী ১</h2>
+<div class="f">
+<label><span>পূর্ণ নাম</span><input id="w1Name"></label>
+<label><span>পিতার নাম</span><input id="w1Father"></label>
+<label><span>জাতীয় পরিচয়পত্র নম্বর (ঐচ্ছিক)</span><input id="w1Nid"></label>
+<label><span>মোবাইল নম্বর</span><input id="w1Mobile"></label>
+<label class="full"><span>ঠিকানা</span><textarea id="w1Address"></textarea></label>
+</div>
+</section>
+
+<section class="card">
+<h2>৮. সাক্ষী ২</h2>
+<div class="f">
+<label><span>পূর্ণ নাম</span><input id="w2Name"></label>
+<label><span>পিতার নাম</span><input id="w2Father"></label>
+<label><span>জাতীয় পরিচয়পত্র নম্বর (ঐচ্ছিক)</span><input id="w2Nid"></label>
+<label><span>মোবাইল নম্বর</span><input id="w2Mobile"></label>
+<label class="full"><span>ঠিকানা</span><textarea id="w2Address"></textarea></label>
+</div>
+</section>
+
+<div class="btns">
+<button type="button" onclick="window.print()">প্রিন্ট / PDF করুন</button>
+<button type="button" class="alt" id="copyBtn">লেখা কপি করুন</button>
+</div>
+<p class="note"><strong>খেয়াল করুন:</strong> এটি একটি সাধারণ আবেদনপত্রের ফরম্যাট মাত্র, আইনি পরামর্শ নয়। নামজারির নিয়ম, প্রয়োজনীয় কাগজপত্র ও ফি এলাকা ও ক্ষেত্র অনুযায়ী ভিন্ন হতে পারে। আবেদন জমা দেওয়ার আগে সংশ্লিষ্ট উপজেলা ভূমি অফিস থেকে হালনাগাদ তথ্য জেনে নিন এবং প্রয়োজনে আইনজীবী বা অভিজ্ঞ ব্যক্তির পরামর্শ নিন।</p>
+</div>
+
+<div class="preview-wrap">
+<div id="preview" aria-label="আবেদনপত্রের প্রিভিউ"></div>
+</div>
+</div>
+
+<section class="card faq faqcard" style="margin-top:18px">
+<h2>সাধারণ জিজ্ঞাসা (FAQ)</h2>
+<h3>নামজারি (মিউটেশন) কী?</h3>
+<p>জমির মালিকানা বদল হলে সরকারি রেকর্ডে (খতিয়ানে) নতুন মালিকের নাম অন্তর্ভুক্ত করার প্রক্রিয়াকেই সাধারণভাবে নামজারি বা মিউটেশন বলা হয়। জমি কেনা, উত্তরাধিকার, দান বা বণ্টনের পর সাধারণত নামজারির আবেদন করা হয়।</p>
+<h3>এই টুল দিয়ে কী করা যায়?</h3>
+<p>আবেদনকারী ও পূর্বের মালিকের তথ্য, জমির তফসিল, দলিলের বিবরণ এবং সংযুক্ত কাগজপত্রের তালিকাসহ একটি পরিষ্কার আবেদনপত্রের খসড়া তৈরি করা যায়। লাইভ প্রিভিউ দেখে ভুল ঠিক করে A4 সাইজে প্রিন্ট বা PDF করা যায়, আবার লেখা কপি করে অন্য কোথাও বসানোও যায়।</p>
+<h3>আবেদনপত্র কোথায় জমা দিতে হয়?</h3>
+<p>সাধারণত জমিটি যে উপজেলায় অবস্থিত, সেই উপজেলা ভূমি অফিসে সহকারী কমিশনার (ভূমি) বরাবর আবেদন করা হয়। আপনার এলাকার সঠিক নিয়ম ও প্রয়োজনীয় কাগজপত্র সংশ্লিষ্ট অফিস থেকে জেনে নেওয়াই সবচেয়ে নিরাপদ।</p>
+<h3>সাক্ষীর তথ্য কেন দেওয়া হয়েছে?</h3>
+<p>অনেক ক্ষেত্রে আবেদনপত্রের সঙ্গে সাক্ষীর নাম ও স্বাক্ষর রাখা হয়। তাই সাক্ষী ১ ও সাক্ষী ২-এর নাম, পিতার নাম, ঠিকানা, পরিচয়পত্র ও মোবাইলসহ স্বাক্ষর ও তারিখের জায়গা রাখা হয়েছে। প্রয়োজন না হলে ওই অংশ খালি রাখলেই চলবে।</p>
+<h3>আমার তথ্য কি কোথাও সংরক্ষিত হয়?</h3>
+<p>না। এই টুলটি সম্পূর্ণ আপনার ব্রাউজারেই চলে; লেখা তথ্য কোনো সার্ভারে পাঠানো বা সংরক্ষণ করা হয় না।</p>
+<h3>আরও দরকারি টুল কোথায় পাব?</h3>
+<p>CV, রেজুমে, কভার লেটারসহ নানা ক্যারিয়ার ও ডকুমেন্ট টুল পাবেন <a href="https://easycvbd.com/">Easy CV BD</a>-তে। সব টুলের তালিকা দেখুন <a href="https://easycvbd.com/tools.php">Easy CV BD Tools</a> পেজে।</p>
+</section>
+</div>
+<footer>তৈরি করেছে <a href="https://easycvbd.com/">Easy CV BD</a> — CV, রেজুমে ও ক্যারিয়ার-সহায়ক নানা অনলাইন টুল। এটি একটি সাধারণ ফরম্যাট, আইনি পরামর্শ নয়।</footer>
+<script>
+const $=id=>document.getElementById(id);
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const v=(id,fb)=>{const t=($(id).value||'').trim();return t?esc(t):(fb||'..............................');};
+const raw=id=>($(id).value||'').trim();
+const BN='০১২৩৪৫৬৭৮৯';
+const bnNum=s=>String(s).replace(/[0-9]/g,d=>BN[d]);
+function fmtDate(id){const t=raw(id);if(!t)return '';const p=t.split('-');if(p.length!==3)return esc(t);return bnNum(p[2]+'/'+p[1]+'/'+p[0]);}
+const ONES=['শূন্য','এক','দুই','তিন','চার','পাঁচ','ছয়','সাত','আট','নয়','দশ','এগারো','বারো','তেরো','চৌদ্দ','পনেরো','ষোলো','সতেরো','আঠারো','উনিশ','বিশ','একুশ','বাইশ','তেইশ','চব্বিশ','পঁচিশ','ছাব্বিশ','সাতাশ','আঠাশ','ঊনত্রিশ','ত্রিশ','একত্রিশ','বত্রিশ','তেত্রিশ','চৌত্রিশ','পঁয়ত্রিশ','ছত্রিশ','সাঁইত্রিশ','আটত্রিশ','ঊনচল্লিশ','চল্লিশ','একচল্লিশ','বিয়াল্লিশ','তেতাল্লিশ','চুয়াল্লিশ','পঁয়তাল্লিশ','ছেচল্লিশ','সাতচল্লিশ','আটচল্লিশ','ঊনপঞ্চাশ','পঞ্চাশ','একান্ন','বাহান্ন','তিপ্পান্ন','চুয়ান্ন','পঞ্চান্ন','ছাপ্পান্ন','সাতান্ন','আটান্ন','ঊনষাট','ষাট','একষট্টি','বাষট্টি','তেষট্টি','চৌষট্টি','পঁয়ষট্টি','ছেষট্টি','সাতষট্টি','আটষট্টি','ঊনসত্তর','সত্তর','একাত্তর','বাহাত্তর','তিয়াত্তর','চুয়াত্তর','পঁচাত্তর','ছিয়াত্তর','সাতাত্তর','আটাত্তর','ঊনআশি','আশি','একাশি','বিরাশি','তিরাশি','চুরাশি','পঁচাশি','ছিয়াশি','সাতাশি','আটাশি','ঊননব্বই','নব্বই','একানব্বই','বিরানব্বই','তিরানব্বই','চুরানব্বই','পঁচানব্বই','ছিয়ানব্বই','সাতানব্বই','আটানব্বই','নিরানব্বই'];
+function wordsInt(n){
+  n=Math.floor(Math.abs(n)); if(n===0)return ONES[0];
+  let out='';
+  const crore=Math.floor(n/10000000); n%=10000000;
+  const lakh=Math.floor(n/100000); n%=100000;
+  const thou=Math.floor(n/1000); n%=1000;
+  const hund=Math.floor(n/100); n%=100;
+  if(crore)out+=wordsInt(crore)+' কোটি ';
+  if(lakh)out+=ONES[lakh]+' লক্ষ ';
+  if(thou)out+=ONES[thou]+' হাজার ';
+  if(hund)out+=ONES[hund]+' শত ';
+  if(n)out+=ONES[n];
+  return out.trim();
+}
+function wordsDec(x){
+  const s=String(x); const parts=s.split('.');
+  let out=wordsInt(parseInt(parts[0]||'0',10));
+  if(parts[1]){out+=' দশমিক '+parts[1].split('').map(d=>ONES[+d]).join(' ');}
+  return out;
+}
+function autoWords(srcId,dstId){
+  const t=raw(srcId); if(t===''||isNaN(+t))return;
+  $(dstId).value=wordsDec(t);
+}
+function personLine(prefix){
+  const bits=[];
+  if(raw(prefix+'Father'))bits.push('পিতা: '+v(prefix+'Father'));
+  if(raw(prefix+'Mother'))bits.push('মাতা: '+v(prefix+'Mother'));
+  return bits.join(', ');
+}
+function update(){
+  const mutType=raw('mutTypeOther')?v('mutTypeOther'):esc(raw('mutType'));
+  const enc=[...document.querySelectorAll('.enc:checked')].map(c=>c.value);
+  if(raw('encOther'))raw('encOther').split(',').map(s=>s.trim()).filter(Boolean).forEach(s=>enc.push(s));
+  const landAmt=raw('lAmount');
+  const landTxt=landAmt?bnNum(landAmt)+' শতাংশ'+(raw('lAmountWords')?' (কথায়: '+v('lAmountWords')+' শতাংশ)':''):'.............................. শতাংশ';
+  const deedVal=raw('dValue');
+  let h='';
+  h+='<h3>নামজারি (মিউটেশন) আবেদনপত্র</h3>';
+  h+='<p class="sub">তারিখ: '+(fmtDate('appDate')||'..............................')+(raw('appPlace')?' &nbsp;|&nbsp; স্থান: '+v('appPlace'):'')+'</p>';
+  h+='<p>বরাবর,<br>সহকারী কমিশনার (ভূমি)<br>উপজেলা ভূমি অফিস, '+v('officeUpazila')+'<br>জেলা: '+v('officeDistrict')+'</p>';
+  h+='<p><strong>বিষয়: '+mutType+' নিম্ন তফসিলভুক্ত জমির নামজারি (মিউটেশন) করার আবেদন।</strong></p>';
+  h+='<p>জনাব,<br>সবিনয় নিবেদন এই যে, আমি <strong>'+v('aName')+'</strong>'+(personLine('a')?', '+personLine('a'):'')+(raw('aSpouse')?', স্বামী/স্ত্রী: '+v('aSpouse'):'')+(raw('aNid')?', জাতীয় পরিচয়পত্র নম্বর: '+bnNum(v('aNid')):'')+(raw('aMobile')?', মোবাইল: '+bnNum(v('aMobile')):'')+'। আমার বর্তমান ঠিকানা: '+v('aPresent')+' এবং স্থায়ী ঠিকানা: '+v('aPermanent')+'।</p>';
+  if(raw('pName')){
+    h+='<p>নিম্ন তফসিলভুক্ত জমির পূর্বের মালিক / হস্তান্তরকারী <strong>'+v('pName')+'</strong>'+(personLine('p')?', '+personLine('p'):'')+(raw('pRelation')?', আমার '+v('pRelation'):'')+(raw('pNid')?', জাতীয় পরিচয়পত্র নম্বর: '+bnNum(v('pNid')):'')+(raw('pMobile')?', মোবাইল: '+bnNum(v('pMobile')):'')+(raw('pAddress')?', ঠিকানা: '+v('pAddress'):'')+'।</p>';
+  }
+  h+='<p><strong>জমির তফসিল:</strong></p><table>';
+  const rows=[
+    ['জেলা',v('lDistrict')],['উপজেলা / থানা',v('lUpazila')],['মৌজা',v('lMouza')],
+    ['জে.এল. নম্বর',raw('lJl')?bnNum(v('lJl')):v('lJl')],
+    ['খতিয়ান নম্বর',v('lKhatian')],['দাগ নম্বর',v('lDag')],
+    ['জমির পরিমাণ',landTxt],
+    ['জমির শ্রেণি / প্রকৃতি',raw('lClass')?v('lClass'):'—'],
+    ['খতিয়ানে লিপিবদ্ধ মালিক',raw('lRecordedOwner')?v('lRecordedOwner'):'—']
+  ];
+  if(raw('lBoundary'))rows.push(['চৌহদ্দি',v('lBoundary')]);
+  rows.forEach(r=>{h+='<tr><th>'+r[0]+'</th><td>'+r[1]+'</td></tr>';});
+  h+='</table>';
+  let own='উক্ত জমি আমি '+mutType+' অর্জন করেছি';
+  if(raw('dType')||raw('dNo')){
+    own+='। দলিলের বিবরণ: '+(raw('dType')?v('dType')+' দলিল':'দলিল')+(raw('dNo')?', নম্বর: '+bnNum(v('dNo')):'')+(fmtDate('dDate')?', তারিখ: '+fmtDate('dDate'):'')+(raw('dOffice')?', '+v('dOffice'):'')+(deedVal?', দলিলের মূল্য: '+bnNum(Number(deedVal).toLocaleString('en-IN'))+' টাকা'+(raw('dValueWords')?' (কথায়: '+v('dValueWords')+' টাকা)':''):'');
+  }
+  own+='।';
+  h+='<p>'+own+'</p>';
+  if(raw('dBackground'))h+='<p>'+v('dBackground')+'</p>';
+  if(raw('dPossession'))h+='<p>'+v('dPossession')+'</p>';
+  if(raw('dExtra'))h+='<p>'+v('dExtra')+'</p>';
+  h+='<p>অতএব, মহোদয়ের নিকট বিনীত প্রার্থনা এই যে, প্রয়োজনীয় যাচাই-বাছাই শেষে উপরোক্ত তফসিলভুক্ত জমি আমার নামে নামজারি (মিউটেশন) করে পৃথক খতিয়ান সৃজনপূর্বক ডি.সি.আর. প্রদান করার প্রয়োজনীয় ব্যবস্থা গ্রহণে আপনার সদয় মর্জি হয়।</p>';
+  if(enc.length){
+    h+='<div class="keep"><p style="margin-bottom:4px"><strong>সংযুক্ত কাগজপত্র:</strong></p><p style="margin:0">'+enc.map((e,i)=>bnNum(i+1)+'. '+esc(e)).join('<br>')+'</p></div>';
+  }
+  if(raw('copyTo'))h+='<p style="margin-top:10px"><strong>অনুলিপি:</strong> '+v('copyTo')+'</p>';
+  h+='<div class="sigrow">';
+  h+='<div class="sig"><div class="line">আবেদনকারীর স্বাক্ষর</div>নাম: '+v('aName')+'<br>তারিখ: '+(fmtDate('appDate')||'..............................')+(raw('aMobile')?'<br>মোবাইল: '+bnNum(v('aMobile')):'')+'</div>';
+  h+='<div class="sig"><div class="line">সাক্ষী ১-এর স্বাক্ষর</div>নাম: '+v('w1Name')+(raw('w1Father')?'<br>পিতা: '+v('w1Father'):'')+(raw('w1Address')?'<br>ঠিকানা: '+v('w1Address'):'')+(raw('w1Nid')?'<br>জাতীয় পরিচয়পত্র: '+bnNum(v('w1Nid')):'')+(raw('w1Mobile')?'<br>মোবাইল: '+bnNum(v('w1Mobile')):'')+'<br>তারিখ: ..............................</div>';
+  h+='</div>';
+  h+='<div class="sigrow" style="margin-top:26px">';
+  h+='<div class="sig"><div class="line">সাক্ষী ২-এর স্বাক্ষর</div>নাম: '+v('w2Name')+(raw('w2Father')?'<br>পিতা: '+v('w2Father'):'')+(raw('w2Address')?'<br>ঠিকানা: '+v('w2Address'):'')+(raw('w2Nid')?'<br>জাতীয় পরিচয়পত্র: '+bnNum(v('w2Nid')):'')+(raw('w2Mobile')?'<br>মোবাইল: '+bnNum(v('w2Mobile')):'')+'<br>তারিখ: ..............................</div>';
+  h+='<div></div></div>';
+  $('preview').innerHTML=h;
+}
+document.querySelectorAll('input,select,textarea').forEach(el=>{
+  el.addEventListener('input',()=>{
+    if(el.id==='lAmount')autoWords('lAmount','lAmountWords');
+    if(el.id==='dValue')autoWords('dValue','dValueWords');
+    update();
+  });
+  el.addEventListener('change',update);
+});
+$('copyBtn').addEventListener('click',async()=>{
+  const text=$('preview').innerText;
+  try{await navigator.clipboard.writeText(text);$('copyBtn').textContent='কপি হয়েছে ✓';}
+  catch(e){
+    const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();
+    document.execCommand('copy');ta.remove();$('copyBtn').textContent='কপি হয়েছে ✓';
+  }
+  setTimeout(()=>$('copyBtn').textContent='লেখা কপি করুন',2000);
+});
+update();
+</script>
+</body>
+</html>
